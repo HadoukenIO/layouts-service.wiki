@@ -2,35 +2,33 @@ This roadmap is meant to provide a high-level view into the prioritization and p
 
 # Roadmap
 
+## Configuration improvements
+* Feature filtering
+    * Using service or application manifest to configure the different feature sets in Layouts
+    * Control desktop wide settings in DeskTopOwnerSettings
+* Configuration API
+    * Settings affecting a single application can be controlled programmatically
+
+## Multi monitor support
+* The current Layouts service support layouts distributed across multiple monitors, but has limited support for changing the display setup.
+    * Support for controlled handling changing resolution
+    * Support for controlled handling monitor setup
+
+## Workspace Management
+* Default layout management app for saving/restoring workspaces
+    * Can be turned on/off in config for platforms providing their own layout management UI
+
 ##  Snap and Dock Enhancements
-* Z-order Management of grouped windows
-   * All windows in a group share same z-ordering
-      * When one window in a group is brought to front, all are
-      * Doesn’t apply to minimizing/maximizing a window (this window is still ungrouped)
-* Resizing windows within an existing snapped group
-   * Fixing edge cases
-* Snapping behavior
-   * Support snap regions on all sides
-      * make snap regions configurable
-* New APIs
-   * Unlocking a snapped group
-      * All windows in a group are undocked
+* Snap and dock API extensions
    * Snap and unsnap windows
       * Get available/snap-able sides of given window (for a given window context)
    * Get current state of a given window and/or snapped group.
 
-## Workspace Management
-* Extraction of a layout manifest JSON from a layout
-   * Window positioning and grouping
-   * Application state
-      * APIs will support re-creation of a layout from a manifest, as well as extracting its state, and closing the layout. 
-      * Configuration will specify the details of the data store for the layouts
-* APIs will support the ability to delete, duplicate, and create new layouts.
-   * Layouts can be named
-   * Layout manifests & workspace data can be stored locally or via a web service
-* Window tabbing
-   * Windows can be grouped using a tabbing UI
-   * Dragging/dropping a window onto another window creates a tab set
-   * Windows can be dragged out of a tab set and become independent windows
+## Native support
+* Applications using OpenFin language adapters can take part in Layouts
+    * .NET adapter applications targeted first
 
+## Platform realm vs Desktop owner support
+* Current Layouts support separating different platforms using security realms
+    * Support for platforms realms working in conjunction with DesktoOwnerSettings
 
