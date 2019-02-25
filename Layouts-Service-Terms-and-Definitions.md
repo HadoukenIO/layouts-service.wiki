@@ -21,10 +21,3 @@ Grouping windows as separate tab panels - where only one window is shown at a ti
 * Triggers (in Layouts currently, this is dropping  a window into a specific zone applied to all participating windows
 * Restrictions on which windows can tab with other windows 
 * Treatment of tabbed window Chrome,  sizing, and other behavior
-
-Internal UI
-UI elements and behavior that are applied from within a participating application, using APIs provided by a desktop service.
-
-External UI 
-UI elements and behavior applied directly and automatically by a desktop service. (tab strip, preview windows, etc).
-
