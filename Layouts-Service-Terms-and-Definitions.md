@@ -1,6 +1,8 @@
 ## Abstract
 This page contains the current terms associated with the layouts service and their definitions. These terms are important as they provide a definitive nomenclature by which the group and others should communicate about layouts technology.
 
+## Terms and Definitions
+
 ### Workspace
 Represents the current state of the desktop environment. The data representing a workspace can be saved, stored, and used to rehydrate workspaces after they have been saved.
 
