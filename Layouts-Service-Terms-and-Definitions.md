@@ -6,6 +6,12 @@ This page contains the current terms associated with the layouts service and the
 ### Workspace
 Represents the current state of the desktop environment. The data representing a workspace can be saved, stored, and used to rehydrate workspaces after they have been saved.
 
+### Save Workspace
+Store the data associated with the current workspace on a local or remote drive for later use.
+
+### Restore Workspace
+Retrieve workspace data from a storage location and recreate the state of that workspace.
+
 ### Desktop Service
 A singleton process shared across any number of applications that provides some common functionality to the OpenFin environment.  Desktop Services typically provide an API over the OpenFin bus to consuming applications.  The lifecycle of Desktop Services is managed by the RVM.  
 
