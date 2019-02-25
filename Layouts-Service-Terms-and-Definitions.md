@@ -1,4 +1,5 @@
-These are suggested terms and definitions.  We’re looking for feedback from the group on the validity and utility before documenting for the working group.  We’re also looking for missing terminology and hope to use this to build ongoing documentation as one of the working group’s functions.
+## Abstract
+This page contains the current terms associated with the layouts service and their definitions. These terms are important as they provide a definitive nomenclature by which the group and others should may communicate about layouts technology.
 
 ### Desktop Service
 A singleton process shared across any number of applications that provides some common functionality to the OpenFin environment.  Desktop Services typically provide an API over the OpenFin bus to consuming applications.  The lifecycle of Desktop Services is managed by the RVM.  
