@@ -1,34 +1,30 @@
-This roadmap is meant to provide a high-level view into the prioritization and planning of work for the Layouts Service project.  Use this list as a starting point for alignment of participation in the development community.  If you have requirements, suggestions, or questions you don't see addressed here, please refer to the Issues section of this project.  If you don't see a corresponding issue there, please create one.
+This feature set is meant to provide a high-level view into the potential feature set for the OpenFin Layouts Service for purposes of prioritization.  They are currently not in priority order.  Use this list as a starting point for alignment of participation in the development community.  If you have requirements, suggestions, or questions you don't see addressed here, please refer to the Issues section of this project.  If you don't see a corresponding issue there, please create one.
 
-# Roadmap
+# Feature Set
 
-## Configuration improvements
-* Feature filtering
-    * Using service or application manifest to configure the different feature sets in Layouts
-    * Control desktop wide settings in DeskTopOwnerSettings
-* Configuration API
-    * Settings affecting a single application can be controlled programmatically
+## General New Features
+* Title Bar / Top-Frame Solution
+* Native/External (non-OF) Window Integration
+* Auto-resize from monitor edges
+    * Corners for the quarters 
+    * Sides do halves (already in Windows)
+    * Top edge to maximize (already in Windows)
+    * Bottom makes thirds
+* Window Splitting (half and resize window on drop)
+* Window Tiling
+* Desktop Owner Setting Configuration
+* Add / Improve animations (closing a tab, closing a window, etc.)
 
-## Multi monitor support
-* The current Layouts service support layouts distributed across multiple monitors, but has limited support for changing the display setup.
-    * Support for controlled handling changing resolution
-    * Support for controlled handling monitor setup
 
-## Workspace Management
-* Default layout management app for saving/restoring workspaces
-    * Can be turned on/off in config for platforms providing their own layout management UI
+## Tabbing
+* Default tabstrip re-design
+* Hotkeys
+* Default/Configurable new tab
+* Combine Tabgroups
+* Tabstrip on the sides (instead of top)
+* Drag app icon onto tab and launch app
 
-##  Snap and Dock Enhancements
-* Snap and dock API extensions
-   * Snap and unsnap windows
-      * Get available/snap-able sides of given window (for a given window context)
-   * Get current state of a given window and/or snapped group.
-
-## Native support
-* Applications using OpenFin language adapters can take part in Layouts
-    * .NET adapter applications targeted first
-
-## Platform realm vs Desktop owner support
-* Current Layouts support separating different platforms using security realms
-    * Support for platforms realms working in conjunction with DesktoOwnerSettings
-
+## Other
+* Save & Restore improvements
+* .NET integration
+* Monitor change intelligence
