@@ -4,6 +4,7 @@ This feature set is meant to provide a high-level view into the potential featur
 
 ## General New Features
 * Title Bar / Top-Frame Solution
+* Monitor Scaling
 * Native/External (non-OF) Window Integration
 * Auto-resize from monitor edges
     * Corners for the quarters 
